@@ -2,7 +2,7 @@
 
 - **Mã đề:** 05
 - **Họ tên:** Trịnh Trần Công Huy
-- **Lớp:** HCM-KS25-CNTT5
+- **Lớp:** HCM-KS25-CNTT5 cscs s
 - **Link repository:** *(chưa đẩy lên GitHub)*
 - **Hệ điều hành (Windows/macOS):** Windows 11
 - **Phiên bản Python (gõ `python --version`):** Python 3.13.15
